@@ -100,6 +100,16 @@ The details of each connection, with pin diagrams, are in [Step-by-step assembly
 7. **12 V enters the Nano only through VIN**, never through 3V3 or VBUS.
 8. **To charge, the USB-C goes into the 3S charger, not the Nano**, with the switch on **O**.
 
+## 3D design (Onshape)
+
+The enclosure, the motor mount, the shaft and the tube discs are designed in Onshape:
+
+**➡️ [Open the 3D design in Onshape](https://cad.onshape.com/documents/a6bc048af111c9ea02c549e0/w/f663a6d0ea38a6a86e12286a/e/4cc1d0cf6e4f11c1fe431934)**
+
+- You can **view** the assembly and rotate it in the browser, without installing anything.
+- To **modify** it, create a free account and use **Make a copy**: you get your own copy, and the original stays unchanged.
+- To **print** a part: right-click the part → **Export…** → **STL**.
+
 ## Repository structure
 
 ```

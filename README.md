@@ -100,6 +100,16 @@ El detalle de cada conexión, con diagramas de los pines, está en [Armado paso 
 7. **Los 12 V entran al Nano solo por VIN**, nunca por 3V3 ni VBUS.
 8. **Para cargar, el USB-C va al cargador 3S, no al Nano**, con el interruptor en **O**.
 
+## Diseño 3D (Onshape)
+
+La caja, el soporte del motor, el eje y los discos portatubos están diseñados en Onshape:
+
+**➡️ [Abrir el diseño 3D en Onshape](https://cad.onshape.com/documents/a6bc048af111c9ea02c549e0/w/f663a6d0ea38a6a86e12286a/e/4cc1d0cf6e4f11c1fe431934)**
+
+- Puedes **ver** el ensamblaje y girarlo en el navegador, sin instalar nada.
+- Para **modificarlo**, crea una cuenta gratuita y usa **Make a copy**: se crea tu propia copia, y el original no cambia.
+- Para **imprimir** una pieza: clic derecho en la pieza → **Export…** → **STL**.
+
 ## Estructura del repositorio
 
 ```
