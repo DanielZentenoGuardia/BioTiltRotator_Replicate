@@ -1,6 +1,6 @@
 # 6 · Problemas frecuentes
 
-[← Ajustes y mediciones](05-ajustes-y-mediciones.md) · [Volver al inicio](../README.md)
+[← Ajustes y mediciones](05-ajustes-y-mediciones.md) · [Volver al inicio](../README.md) · Siguiente: [Batería portátil →](07-bateria-portatil.md)
 
 Todos estos problemas aparecieron durante el armado del prototipo real.
 
@@ -52,6 +52,12 @@ Baja el Vref. Un motor tibio o calientito (hasta ~50–60 °C, aguantable al tac
 
 ### El multímetro no lee
 Ver [Ajustes: usar el multímetro](05-ajustes-y-mediciones.md#el-multímetro-no-marca-nada).
+
+### Problemas con la batería, el BMS o el cargador
+Ver [Batería portátil: problemas frecuentes](07-bateria-portatil.md#problemas-frecuentes-con-la-batería).
+
+### El motor gira una vuelta hacia un lado y luego hacia el otro, sin parar
+Está cargado el programa del **paso 1**, que hace justamente eso. Carga el programa completo: `pio run -e principal -t upload`.
 
 ### No puedo cargar el programa
 Ver [Cargar el programa: problemas al cargar](04-cargar-el-programa.md#problemas-al-cargar).

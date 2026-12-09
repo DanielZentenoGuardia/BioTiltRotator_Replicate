@@ -109,3 +109,21 @@ El display muestra la velocidad que **calcula el programa**. Para saber si el ej
 | No pita nunca | probablemente es la pata de la lucecita interna (si tiene) |
 
 Un interruptor de enchufe (por ejemplo, `10(4)A 250V~`) sirve sin problema para 12 V y 0.2 A. Si tiene lucecita de neón, no se va a encender con 12 V, pero el interruptor funciona igual.
+
+---
+
+## 6. Medir la batería y la placa de potencia
+
+Multímetro en **V⎓ (20 V)**, con la punta negra en el **−** de la celda 1 (poste **B−**):
+
+| Punto | Debe marcar |
+|---|---|
+| Poste **B1** | ~3,7 V (máx. 4,2 V) |
+| Poste **B2** | ~7,4 V (máx. 8,4 V) |
+| Poste **B+** | ~11,1 V (máx. 12,6 V) |
+| Cada celda por separado (B−→B1, B1→B2, B2→B+) | lo mismo en las tres (diferencia < 0,1 V) |
+| Salida del cargador (BAT–GND, sin batería y con USB-C) | ~12,6 V |
+| **P+ → P−** | voltaje del pack (0 V = BMS dormido o cortado) |
+| **VIN del Nano → GND** (interruptor en I) | voltaje del pack |
+
+Detalle en [Batería portátil](07-bateria-portatil.md).

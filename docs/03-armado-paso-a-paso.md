@@ -191,3 +191,9 @@ Carga el programa completo: `pio run -e principal -t upload`.
 6. **Interruptor:** en **O**, el motor queda suelto. El display sigue encendido porque el Nano recibe energía del USB.
 
 🎉 **¡Listo!** Si algo no funcionó, revisa [Problemas frecuentes](06-problemas-frecuentes.md).
+
+---
+
+## Etapas 9 a 11 · Versión portátil
+
+Para que el rotador funcione sin la fuente de laboratorio ni el computador, sigue con [Batería portátil](07-bateria-portatil.md): pack 3S de 18650, BMS y cargador USB-C en una placa preperforada, interruptor en el P+, VIN del Nano a 12 V y, al final, desconectar el USB del computador.
