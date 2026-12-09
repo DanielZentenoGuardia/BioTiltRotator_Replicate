@@ -1,5 +1,7 @@
 # BioTilt Rotator — Guía para replicarlo
 
+> 🇬🇧 **English version:** [english/README.md](english/README.md)
+
 Un **rotador de tubos de laboratorio** hecho con un Arduino Nano ESP32, un motor paso a paso NEMA 17 y un driver A4988. Gira entre −60 y +60 RPM, acelera y frena suave, y muestra la velocidad en un display de 4 dígitos.
 
 Este repositorio está pensado para **personas que recién empiezan en electrónica**. El código está comentado línea por línea, y la guía explica cada concepto a medida que lo necesitas.
@@ -104,6 +106,7 @@ El detalle de cada conexión, con diagramas de los pines, está en [Armado paso 
 BioTiltRotator_Replicate/
 ├── README.md                ← estás aquí
 ├── docs/                    ← la guía, en orden (01 a 07)
+├── english/                 ← versión completa en inglés (guía + firmware)
 └── firmware/                ← proyecto de PlatformIO
     ├── platformio.ini       ← define los 4 programas
     └── src/
